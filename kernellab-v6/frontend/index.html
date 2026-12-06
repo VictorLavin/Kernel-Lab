@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KernelLab: elige tu kernel</title>
+<link rel="icon" type="image/webp" href="img/linux.webp">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<main class="home">
+  <h1>¿Qué kernel quieres explorar?</h1>
+  <p class="sub">KernelLab simula cómo los cambios de configuración afectan al arranque, la seguridad y el rendimiento. Elige un sistema para empezar.</p>
+  <div class="choices">
+    <a class="choice linux" href="linux.html">
+      <span class="ico"><span class="lg" style="--s:48px"><img src="img/linux.webp" alt="" width="48" height="48"></span></span>
+      <h2>Kernel de Linux</h2>
+      <p>Monolítico con módulos y de código abierto. Se configura al compilarlo con opciones <code>CONFIG_*</code>.</p>
+      <span class="go">Abrir laboratorio de Linux →</span>
+    </a>
+    <a class="choice windows" href="windows.html">
+      <span class="ico"><span class="lg" style="--s:48px"><img src="img/windows.webp" alt="" width="48" height="48"></span></span>
+      <h2>Kernel de Windows</h2>
+      <p>Kernel híbrido NT y propietario, en cinco ediciones (Home, Pro, Enterprise, Education y Workstation). Se ajusta con <code>bcdedit</code>, el registro y las características del sistema.</p>
+      <span class="go">Abrir laboratorio de Windows →</span>
+    </a>
+    <a class="choice macos" href="mac.html">
+      <span class="ico"><span class="lg" style="--s:48px"><img src="img/macos.webp" alt="" width="48" height="48"></span></span>
+      <h2>Kernel de macOS</h2>
+      <p>Kernel híbrido XNU (Mach y BSD), con Darwin abierto y el resto propietario. Se ajusta con <code>nvram</code>, <code>csrutil</code>, los Ajustes del sistema y MDM, con perfiles Estándar, Empresa, Educación y Estación de trabajo.</p>
+      <span class="go">Abrir laboratorio de macOS →</span>
+    </a>
+  </div>
+  <table>
+    <thead><tr><th></th><th>Linux</th><th>Windows</th><th>macOS</th></tr></thead>
+    <tbody>
+      <tr><td>Tipo de kernel</td><td>Monolítico con módulos</td><td>Híbrido (NT)</td><td>Híbrido (XNU: Mach y BSD)</td></tr>
+      <tr><td>Código</td><td>Abierto (GPL)</td><td>Propietario</td><td>Darwin abierto, el resto propietario</td></tr>
+      <tr><td>Se configura con</td><td>.config y compilación</td><td>bcdedit, registro y características</td><td>Ajustes, nvram, csrutil y MDM</td></tr>
+      <tr><td>Opciones simuladas</td><td>35</td><td>36</td><td>39</td></tr>
+    </tbody>
+  </table>
+  <p class="foot">Simulaciones educativas con valores conceptuales: no modifican tu sistema.</p>
+</main>
+</body>
+</html>
