@@ -37,3 +37,6 @@ También puedes abrir `frontend/index.html` directamente en el navegador: las si
 - **Tomcat 9 o Java EE 8 (`javax.*`)**: cambia en el código `jakarta.servlet` por `javax.servlet` y en el `pom.xml` usa `javax:javaee-web-api:8.0.1`.
 - La contraseña de `db.properties` y el CORS con `*` son solo para desarrollo. También puedes definir `KERNELLAB_DB_URL`, `KERNELLAB_DB_USER` y `KERNELLAB_DB_PASSWORD` como variables de entorno.
 - Las consultas usan `PreparedStatement`, así que los datos que llegan del navegador nunca se concatenan en el SQL.
+## Cambios
+Seguiré mirando y corrigiendo para hacerlo lo más funcional posible, actualmente no hay una base de datos simulada por lo que para enviar datos deberá según su sistema operativo instalar en su terminal los componentes que permitan conectarse
+con la base de datos, tener en cuenta que esto es solo visual y con fines educativos para tocar funciones básicas de un kernell.
